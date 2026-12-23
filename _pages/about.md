@@ -15,22 +15,33 @@ profile:
     <p>Waterloo, State 12345</p>
     -->
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: false # includes a list of papers marked as "selected={true}"
+social: false # includes social icons at the bottom of the page
 
 announcements:
-  enabled: true # includes a list of news items
+  enabled: false # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: true
+  enabled: false
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+Hi, I'm Kate! I'm a Master's student in [Management Science and Engineering](https://uwaterloo.ca/management-science-engineering/graduate-studies/future-students/programs#research) at the University of Waterloo, where I am co-supervised by [Dr. Sharon Ferguson](https://www.uwshare-lab.ca/) and [Dr. Ada Hurst](https://uwaterloo.ca/management-science-engineering/profile/adahurst).
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+My research interests lie at the intersection of human-computer interaction (HCI), design, and engineering education. I'm particularly interested in how generative AI is changing the way people design and learn, and how we can develop AI-supported tools that better account for users' needs and contexts.
+
+I have been involved in teaching at the University of Waterloo as a Graduate Teaching Assistant for MSE 100: Management Engineering Concepts. This is a first-year course that introduces students to engineering design, problem-solving, and foundational management engineering concepts. My teaching responsibilities have included delivering lectures, leading tutorials and labs, developing course materials, and grading student work.
+
+I previously completed my BASc in [Management Engineering](https://uwaterloo.ca/engineering/future-students/management-engineering) at Waterloo, where I developed a strong interest in human-centered design. Beyond research, I'm passionate about teaching and student mentorship, and I'm actively involved in the engineering community through student leadership and outreach initiatives. Outside of academics, you can usually find me playing rugby or flag football!
+
+<!--
+#Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+
+#Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+
+#Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+-->
