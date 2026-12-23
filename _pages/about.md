@@ -1,8 +1,8 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: 
 
 profile:
   align: right
@@ -34,9 +34,9 @@ Hi, I'm Kate! I'm a Master's student in [Management Science and Engineering](htt
 
 My research interests lie at the intersection of human-computer interaction (HCI), design, and engineering education. I'm particularly interested in how generative AI is changing the way people design and learn, and how we can develop AI-supported tools that better account for users' needs and contexts.
 
-I have been involved in teaching at the University of Waterloo as a Graduate Teaching Assistant for MSE 100: Management Engineering Concepts. This is a first-year course that introduces students to engineering design, problem-solving, and foundational management engineering concepts. My teaching responsibilities have included delivering lectures, leading tutorials and labs, developing course materials, and grading student work.
+I have been involved in teaching at the University of Waterloo as a Graduate Teaching Assistant for MSE 100: Management Engineering Concepts. This is a first-year course that introduces students to engineering design, problem-solving, and foundational management engineering concepts. My teaching responsibilities have included delivering lectures, leading tutorials and labs, developing course materials, and grading.
 
-I previously completed my BASc in [Management Engineering](https://uwaterloo.ca/engineering/future-students/management-engineering) at Waterloo, where I developed a strong interest in human-centered design. Beyond research, I'm passionate about teaching and student mentorship, and I'm actively involved in the engineering community through student leadership and outreach initiatives. Outside of academics, you can usually find me playing rugby or flag football!
+I previously completed my BASc in [Management Engineering](https://uwaterloo.ca/engineering/future-students/management-engineering) at Waterloo, where I developed a strong interest in human-centered design. Beyond research, I'm passionate about student mentorship, and I'm actively involved in the engineering community through student leadership and outreach initiatives. Outside of academics, you can usually find me playing rugby!
 
 <!--
 #Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
