@@ -28,6 +28,112 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
+<!-- FORCE DARK MODE ONLY -->
+<script>
+  document.documentElement.setAttribute("data-theme", "dark");
+</script>
+
+
+<!--NAV BAR STYLING -->
+<style>
+  /* LIGHT MODE */
+  #navbar {
+    background-color: #1c1c1c !important;
+  }
+
+  #navbar a,
+  #navbar .navbar-brand,
+  #navbar .navbar-brand *,
+  #navbar .nav-link,
+  #navbar button,
+  #navbar i,
+  #navbar svg {
+    color: white !important;
+  }
+
+  #navbar .navbar-nav .active,
+  #navbar .navbar-nav .active a,
+  #navbar .navbar-nav a.active,
+  #navbar .navbar-nav .active .nav-link {
+    color: var(--global-theme-color) !important;
+  }
+
+  /* DARK MODE */
+  html[data-theme="dark"] #navbar {
+  background: #e8e8e8 !important;
+  background-color: #e8e8e8 !important;
+  opacity: 1 !important;
+  filter: none !important;
+}
+
+  html[data-theme="dark"] #navbar a,
+  html[data-theme="dark"] #navbar .navbar-brand,
+  html[data-theme="dark"] #navbar .navbar-brand *,
+  html[data-theme="dark"] #navbar .nav-link,
+  html[data-theme="dark"] #navbar button,
+  html[data-theme="dark"] #navbar i,
+  html[data-theme="dark"] #navbar svg {
+    color: #1c1c1c !important;
+  }
+
+  html[data-theme="dark"] #navbar .navbar-nav .active,
+  html[data-theme="dark"] #navbar .navbar-nav .active a,
+  html[data-theme="dark"] #navbar .navbar-nav a.active,
+  html[data-theme="dark"] #navbar .navbar-nav .active .nav-link {
+    color: var(--global-theme-color) !important;
+  }
+</style>
+
+<!-- HEADER STYLING -->
+
+<style>
+/* Remove space above page title */
+main {
+  padding-top: 0 !important;
+}
+
+main .container {
+  padding-top: 0 !important;
+}
+
+.post {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+.post-header {
+  background-color: var(--global-theme-color);
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-top: -50px !important;
+  box-sizing: border-box;
+  padding: 20px max(20px, calc((100vw - 930px) / 2));
+  margin-bottom: 40px;
+  display: flex;
+  align-items: center;
+  min-height: 0;
+  height: auto;
+  justify-content: center;
+}
+
+.post-header .post-title {
+  color: white !important;
+  text-align: center !important; 
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.2 !important;
+}
+
+</style>
+
+<!-- MAKES TITLE WHITE -->
+<style>
+  .post-header .post-title,
+  .post-header .post-title * {
+    color: white !important;
+  }
+</style>
+
 
 Hi, I'm Kate! I'm a Master's student in [Management Science and Engineering](https://uwaterloo.ca/management-science-engineering/graduate-studies/future-students/programs#research) at the University of Waterloo, where I am co-supervised by [Dr. Sharon Ferguson](https://www.uwshare-lab.ca/) and [Dr. Ada Hurst](https://uwaterloo.ca/management-science-engineering/profile/adahurst).
 
