@@ -1,189 +1,242 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
+  name: Kate Percy-Robb
+  label: MASc Student in Management Science and Engineering
+  email: kpercyro@uwaterloo.ca
+  location: Waterloo, Ontario, Canada
   image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
-
-  social_networks:
-    - network: X
-      username: AlbertEinstein
-    - network: GitHub
-      username: example
-    - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+  summary: ""
 
   sections:
-    Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
-        highlights:
-          - Description 1.
-          - Description 2.
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
+    Education:
+      - institution: University of Waterloo
+        location: Waterloo, Ontario, Canada
+        url: https://uwaterloo.ca/
+        area: Management Science and Engineering
+        studyType: Master of Applied Science (MASc)
+        start_date: 2026-05
+        end_date: 2028-05
         highlights:
-          - Description 1.
-          - Description 2.
+          - "GPA: 93/100"
+          - "Thesis-based, under the supervision of Dr. Sharon Ferguson and Dr. Ada Hurst."
+
+      - institution: University of Waterloo
+        location: Waterloo, Ontario, Canada
+        url: https://uwaterloo.ca/
+        area: Management Engineering
+        studyType: Bachelor of Applied Science (BASc), Honours
+        start_date: 2021-09
+        end_date: 2026-04
+        highlights:
+          - "GPA: 84/100"
+          - "Computing Option: Specialized in UX and Computer Programming through technical elective selection."
 
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: University of Waterloo
+        position: Graduate Teaching Assistant
+        location: Waterloo, Ontario, Canada
+        start_date: 2026-09
+        end_date: Present
+        summary: >
+          MSE 100:
+          Management Engineering Concepts.
         highlights:
-          - Relativity
-          - Description 2.
+          - "Delivered lectures, tutorials and labs teaching engineering design."
+          - "Designed Figma instructional content, developing hands-on activities for students."
+          - "Marked student assessments, providing feedback to support learning and skill development."
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+      - company: University of Waterloo
+        position: Undergraduate Research Assistant
+        location: Waterloo, Ontario, Canada
+        start_date: 2026-01
+        end_date: 2026-04
+
+      - company: University of Waterloo
+        position: Undergraduate Teaching Assistant
+        location: Waterloo, Ontario, Canada
+        start_date: 2025-09
+        end_date: 2025-12
+        summary: >
+          MSE 100: Management Engineering Concepts and MSE 121:
+          Introduction to Computer Programming.
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Supported tutorials, labs, grading, and student learning."
+          - "Assisted with course instruction and the development of teaching materials."
 
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
+      - company: PointClickCare
+        position: Junior Database Administrator (Co-op)
+        start_date: 2025-01
+        end_date: 2025-04
 
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
+      - company: DG Global
+        position: IT Technical Support Help Desk (Co-op)
+        start_date: 2024-05
+        end_date: 2024-08
 
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
+      - company: NAVBLUE
+        position: Performance Specialist (Co-op)
+        start_date: 2023-09
+        end_date: 2023-12
+
+      - company: NAVBLUE
+        position: Performance Specialist (Co-op)
+        start_date: 2023-01
+        end_date: 2023-04
+
+      - company: Porter Airlines
+        position: Ramp Attendant (Co-op)
+        start_date: 2022-05
+        end_date: 2022-08
 
     Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+      - company: Games Institute, University of Waterloo
+        position: Social Media Co-Chair
+        location: Waterloo, Ontario, Canada
+        start_date: 2026-10
+        end_date: Present
+        summary: >
+          Develop social media content highlighting Games Institute
+          members' participation and research contributions
+          at academic conferences.
+
+      - company: Canadian Design Workshop
+        position: Student Chair
+        location: Waterloo, Ontario, Canada
+        start_date: 2026-05
+        end_date: Present
         highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
+          - "Represent the student perspective in conference planning."
+          - "Contribute to initiatives supporting the student experience."
+          - "Maintain the conference website and develop promotional materials."
+
+      - company: SHARE Lab, University of Waterloo
+        position: Social Chair
+        start_date: 2026-05
+        end_date: Present
+        summary: >
+          Plan and coordinate social events to support
+          community building and connection among lab members.
+
+      - company: Management Science Student Association
+        position: Executive Member
+        location: University of Waterloo
+        start_date: 2026-05
+        end_date: Present
+        highlights:
+          - "Organize events for Management Science and Engineering graduate students."
+          - "Manage event budgets, promotion, logistics, and execution."
+          - "Coordinate communications and resources for graduate students."
+
+      - company: Management Engineering Advisory Board
+        position: Board Member
+        location: University of Waterloo
+        start_date: 2026-01
+        end_date: Present
+        highlights:
+          - "Provide student and recent-graduate perspectives on the Management Engineering curriculum."
+          - "Advise on experiential learning opportunities and alignment with industry expectations."
+
+      - company: Faculty of Engineering, University of Waterloo
+        position: Engineering Faculty Ambassador
+        start_date: 2024-09
+        end_date: Present
+        highlights:
+          - "Represent Management Engineering at recruitment events."
+          - "Engage with prospective students and families at Open House and the Ontario Universities Fair."
+
+      - company: University of Waterloo Flag Football Club
+        position: Student Athlete and Captain
+        start_date: 2024-01
+        end_date: Present
+        highlights:
+          - "Lead team strategy and communication, fostering a collaborative environment."
+          - "Recognized as Offensive Line MVP."
+          - "Coach athletes at development camps."
+
+      - company: University of Waterloo Varsity Rugby
+        position: Varsity Student Athlete
+        start_date: 2023-03
+        end_date: Present
+        highlights:
+          - "Collaborated with teammates to execute strategic gameplay, contributing to an OUA playoff appearance."
+          - "Supported service initiatives through volunteering and fundraising activities in the broader community."
+          - "Mentored junior athletes in navigating varsity athletics, academic demands and personal well-being."
+        
 
     Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
+      - title: U SPORTS Academic All-Canadian (2025-26)
+        date: 2026-08
+        awarder: University of Waterloo
+        summary: Recognition of academic and athletic achievement.
 
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
+      - title: John Fisher Leadership Award
+        date: 2026-06
+        awarder: University of Waterloo
+        summary: "$2,000 CAD"
+      
+      - title: Engineering Dean's Entrance Award
+        awarder: University of Waterloo, Faculty of Engineering
+        date: 2026-05
+        summary: "$5,000 CAD"
 
-    Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
+      - title: Best Prototype Award, Google Futures Lab
+        date: 2026-03
+        awarder: University of Waterloo
+        summary: "$100 CAD"
 
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
+      - title: Glenn Hauer Rugby Excellence Award
+        date: 2026-01
+        awarder: University of Waterloo
+        summary: "$5,000 CAD"
 
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
+      - title: U SPORTS Academic All-Canadian (2024-25)
+        date: 2025-08
+        awarder: University of Waterloo
 
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - title: University of Waterloo Athletic Financial Award
+        date: 2025-01
+        awarder: University of Waterloo
+        summary: "$500 CAD"
 
-    Languages:
-      - name: German
-        summary: "Native speaker"
+      - title: U SPORTS Academic All-Canadian (2023-24)
+        date: 2024-08
+        awarder: University of Waterloo
 
-      - name: English
-        summary: "Fluent"
+      - title: University of Waterloo Athletic Financial Award
+        date: 2024-01
+        awarder: University of Waterloo
+        summary: "$500 CAD"
 
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - title: University of Waterloo President's Scholarship
+        date: 2021-09
+        awarder: University of Waterloo
+        summary: "$2,000 CAD"
 
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
+    Presentations:
+      - name: "The Situated Nature of GenAI-Supported UI Design Processes: A Systematic Literature Review"
+        date: 2026
+        event: Human Factors and Ergonomics Society Inter-University Workshop
+        location: Waterloo, Ontario, Canada
 
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
+      - name: "Career-Fit Confidence in an Evolving Field: Toward Classroom Interventions for Addressing Student (Mis)conceptions in AI Careers"
+        date: 2026
+        event: University of Waterloo Teaching and Learning Conference
+        location: Waterloo, Ontario, Canada
 
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
+    Research:
+      - name: Generative AI for Communication Skill Development
+        summary: >
+          Developing GenAI-supported formative feedback tools
+          for students' oral and visual communication skills,
+          using presentation videos to generate feedback.
 
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
+      - name: Situated GenAI-Supported UI Design
+        summary: >
+          Investigating how generative AI-supported design
+          processes support or constrain situated design.
 
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
-
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: Student Perceptions of AI Careers
+        summary: >
+          Investigating students' perceptions of AI careers,
+          including career-fit confidence, social belonging,
+          and factors influencing persistence in AI-related fields.
